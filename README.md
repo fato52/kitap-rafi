@@ -6,7 +6,7 @@ Bu proje, **Software Persona Mesleki Gelişim Programı · Web Geliştirme; Java
 
 👤 **Geliştiren:** Fatih Öztürk
 
-🔗 **Canlı demo:** _Netlify adresi buraya eklenecek_
+🔗 **Canlı demo:** https://chipper-kitsune-c05ba3.netlify.app
 
 ![KitapRafı ana sayfa](docs/screenshots/01-kitaplarim-listeleme.png)
 
