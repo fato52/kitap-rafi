@@ -1,0 +1,13 @@
+# Netlify yayın ayarları
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# React Router (SPA) için: tüm adresler index.html'e yönlendirilir
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
